@@ -1,0 +1,131 @@
+{
+  "item": {
+    "id": "com.migulu.riddlejoker",
+    "restype": "quick_app",
+    "name": "谜语小丑",
+    "description": "《谜语小丑》Riddle Joker —— 小米手环 9 Pro 完整移植\n\n**故事**\n8月下旬，酷暑未消的日本夏夜。\n主人公晓是一名拥有秘密身份的少年，白天是普通的高中生，夜晚却以代号执行着不为人知的任务。\n在命运的牵引下，他与五位少女相遇——冷静可靠的绚濑、开朗直率的七海、温柔坚强的茉优、神秘莫测的羽月、年幼却认真的千咲。\n平凡的日常之下，暗流悄然涌动。属于他们的故事，从这个夏天开始。\n\n**内容**\n- 全中文剧情：共通线 + 绚濑 / 七海 / 茉优 / 羽月 / 千咲 5 条女主路线\n- 完整移植：全部剧情、选项、分支与后日谈\n- 流光引擎 v2.3.11：转场可打断、跳转到下一个选项、已读进度不再丢失、长按 10 秒退出游戏\n- CG 画廊、流程图、存档读档、快进、自动播放\n\n**CG 导入**\n基础包内不含 CG 图片。全部 CG 由官方插件“谜语小丑导入器”导入，在“添加捆绑项 → 插件”里搜索“谜语小丑导入器”并设为必需，安装后自动导入。\n\n**说明**\n粉丝创作，非官方项目。本项目与 AstroBox、小米及其他设备厂商无关。《Riddle Joker》相关名称、角色及美术作品等知识产权均归原权利人所有。",
+    "preview": [
+      "media/29937.jpg",
+      "media/29938.jpg",
+      "media/29940.jpg",
+      "media/29939.jpg",
+      "media/29941.jpg",
+      "media/29942.jpg",
+      "media/29943.jpg",
+      "media/29935.jpg"
+    ],
+    "icon": "media/29945.png",
+    "cover": "media/29936.jpg",
+    "author": [
+      {
+        "name": "bandbbs_2198485",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "QQ群",
+      "url": "https://qm.qq.com/q/4H1fKaG5W2",
+      "icon": "chat"
+    },
+    {
+      "title": "官网",
+      "url": "https://hdhdhdhdh1551.github.io/migulu-games/",
+      "icon": "globe"
+    }
+  ],
+  "downloads": {
+    "xmrw5xring": {
+      "version": "1.0.39",
+      "file_name": "downloads/com.migulu.riddlejoker.release.1.0.39_code41.rpk",
+      "versionCode": 41
+    },
+    "xmrw6": {
+      "version": "1.0.39",
+      "file_name": "downloads/com.migulu.riddlejoker.release.1.0.39_code41.rpk",
+      "versionCode": 41
+    },
+    "xmb10": {
+      "version": "1.0.39",
+      "file_name": "downloads/com.migulu.riddlejoker.release.1.0.39_code41.rpk",
+      "versionCode": 41
+    },
+    "xmb10nfc": {
+      "version": "1.0.39",
+      "file_name": "downloads/com.migulu.riddlejoker.release.1.0.39_code41.rpk",
+      "versionCode": 41
+    },
+    "xmb10p": {
+      "version": "1.0.39",
+      "file_name": "downloads/com.migulu.riddlejoker.release.1.0.39_code41.rpk",
+      "versionCode": 41
+    },
+    "xmb11": {
+      "version": "1.0.39",
+      "file_name": "downloads/com.migulu.riddlejoker.release.1.0.39_code41.rpk",
+      "versionCode": 41
+    },
+    "xmb11nfc": {
+      "version": "1.0.39",
+      "file_name": "downloads/com.migulu.riddlejoker.release.1.0.39_code41.rpk",
+      "versionCode": 41
+    },
+    "xmb9": {
+      "version": "1.0.39",
+      "file_name": "downloads/com.migulu.riddlejoker.release.1.0.39_code41.rpk",
+      "versionCode": 41
+    },
+    "xmb9p": {
+      "version": "1.0.39",
+      "file_name": "downloads/com.migulu.riddlejoker.release.1.0.39_code41.rpk",
+      "versionCode": 41
+    },
+    "xmws3": {
+      "version": "1.0.39",
+      "file_name": "downloads/com.migulu.riddlejoker.release.1.0.39_code41.rpk",
+      "versionCode": 41
+    },
+    "xmws4xring": {
+      "version": "1.0.39",
+      "file_name": "downloads/com.migulu.riddlejoker.release.1.0.39_code41.rpk",
+      "versionCode": 41
+    },
+    "xmws441": {
+      "version": "1.0.39",
+      "file_name": "downloads/com.migulu.riddlejoker.release.1.0.39_code41.rpk",
+      "versionCode": 41
+    },
+    "xmws4": {
+      "version": "1.0.39",
+      "file_name": "downloads/com.migulu.riddlejoker.release.1.0.39_code41.rpk",
+      "versionCode": 41
+    },
+    "xmws541": {
+      "version": "1.0.39",
+      "file_name": "downloads/com.migulu.riddlejoker.release.1.0.39_code41.rpk",
+      "versionCode": 41
+    },
+    "xmws5": {
+      "version": "1.0.39",
+      "file_name": "downloads/com.migulu.riddlejoker.release.1.0.39_code41.rpk",
+      "versionCode": 41
+    },
+    "xmrw5": {
+      "version": "1.0.39",
+      "file_name": "downloads/com.migulu.riddlejoker.release.1.0.39_code41.rpk",
+      "versionCode": 41
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true,
+    "bundledResources": {
+      "required": [
+        {
+          "type": "plugin",
+          "id": "谜语小丑导入器"
+        }
+      ]
+    }
+  }
+}
