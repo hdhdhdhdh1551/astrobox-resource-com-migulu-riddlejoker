@@ -43,10 +43,14 @@
   ],
   "downloads": {
     "xmb9p": {
-      "version": "1.0.45",
-      "file_name": "downloads/com.migulu.riddlejoker.release.1.0.45_code50-band-engine202.rpk",
-      "versionCode": 50,
+      "version": "1.0.46",
+      "file_name": "downloads/com.migulu.riddlejoker.release.1.0.46_code51-band-facefix.rpk",
+      "versionCode": 51,
       "updatelogs": [
+        {
+          "version": "1.0.46",
+          "content": "修复手环立绘脸部偏移"
+        },
         {
           "version": "1.0.45",
           "content": "流光引擎 2.0.2 月度更新\n1. 修复小米手环 10 Pro 重启问题\n2. 整体引擎流畅度优化\n3. 胶囊型手表支持上滑调出菜单\n4. 新增隐藏立绘功能\n5. 内容屏蔽（跳过 H 场景）开放至全部机型"
@@ -54,10 +58,14 @@
       ]
     },
     "xmb10p": {
-      "version": "1.0.45",
-      "file_name": "downloads/com.migulu.riddlejoker.release.1.0.45_code50-band-engine202.rpk",
-      "versionCode": 50,
+      "version": "1.0.46",
+      "file_name": "downloads/com.migulu.riddlejoker.release.1.0.46_code51-band-facefix.rpk",
+      "versionCode": 51,
       "updatelogs": [
+        {
+          "version": "1.0.46",
+          "content": "修复手环立绘脸部偏移"
+        },
         {
           "version": "1.0.45",
           "content": "流光引擎 2.0.2 月度更新\n1. 修复小米手环 10 Pro 重启问题\n2. 整体引擎流畅度优化\n3. 胶囊型手表支持上滑调出菜单\n4. 新增隐藏立绘功能\n5. 内容屏蔽（跳过 H 场景）开放至全部机型"
