@@ -43,10 +43,14 @@
  ],
  "downloads": {
   "xmb9p": {
-   "version": "1.0.50",
-   "file_name": "downloads/com.migulu.riddlejoker.release.1.0.50_code63-band.rpk",
-   "versionCode": 63,
+   "version": "1.0.51",
+   "file_name": "downloads/com.migulu.riddlejoker.release.1.0.51_code64-band.rpk",
+   "versionCode": 64,
    "updatelogs": [
+    {
+     "version": "1.0.51",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.50",
      "content": "字幕换行修复，导入器自动跳转恢复；胶囊屏包体条目大幅减少，安装更快"
@@ -62,10 +66,14 @@
    ]
   },
   "xmb10p": {
-   "version": "1.0.50",
-   "file_name": "downloads/com.migulu.riddlejoker.release.1.0.50_code63-band.rpk",
-   "versionCode": 63,
+   "version": "1.0.51",
+   "file_name": "downloads/com.migulu.riddlejoker.release.1.0.51_code64-band.rpk",
+   "versionCode": 64,
    "updatelogs": [
+    {
+     "version": "1.0.51",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.50",
      "content": "字幕换行修复，导入器自动跳转恢复；胶囊屏包体条目大幅减少，安装更快"
@@ -81,10 +89,14 @@
    ]
   },
   "xmws3": {
-   "version": "1.0.50",
-   "file_name": "downloads/com.migulu.riddlejoker.release.1.0.50_code63-round.rpk",
-   "versionCode": 63,
+   "version": "1.0.51",
+   "file_name": "downloads/com.migulu.riddlejoker.release.1.0.51_code64-round.rpk",
+   "versionCode": 64,
    "updatelogs": [
+    {
+     "version": "1.0.51",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.50",
      "content": "字幕换行修复，导入器自动跳转恢复；胶囊屏包体条目大幅减少，安装更快"
@@ -96,10 +108,14 @@
    ]
   },
   "xmws4": {
-   "version": "1.0.50",
-   "file_name": "downloads/com.migulu.riddlejoker.release.1.0.50_code63-round.rpk",
-   "versionCode": 63,
+   "version": "1.0.51",
+   "file_name": "downloads/com.migulu.riddlejoker.release.1.0.51_code64-round.rpk",
+   "versionCode": 64,
    "updatelogs": [
+    {
+     "version": "1.0.51",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.50",
      "content": "字幕换行修复，导入器自动跳转恢复；胶囊屏包体条目大幅减少，安装更快"
@@ -111,10 +127,14 @@
    ]
   },
   "xmws4xring": {
-   "version": "1.0.50",
-   "file_name": "downloads/com.migulu.riddlejoker.release.1.0.50_code63-round.rpk",
-   "versionCode": 63,
+   "version": "1.0.51",
+   "file_name": "downloads/com.migulu.riddlejoker.release.1.0.51_code64-round.rpk",
+   "versionCode": 64,
    "updatelogs": [
+    {
+     "version": "1.0.51",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.50",
      "content": "字幕换行修复，导入器自动跳转恢复；胶囊屏包体条目大幅减少，安装更快"
@@ -126,10 +146,14 @@
    ]
   },
   "xmws441": {
-   "version": "1.0.50",
-   "file_name": "downloads/com.migulu.riddlejoker.release.1.0.50_code63-round.rpk",
-   "versionCode": 63,
+   "version": "1.0.51",
+   "file_name": "downloads/com.migulu.riddlejoker.release.1.0.51_code64-round.rpk",
+   "versionCode": 64,
    "updatelogs": [
+    {
+     "version": "1.0.51",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.50",
      "content": "字幕换行修复，导入器自动跳转恢复；胶囊屏包体条目大幅减少，安装更快"
@@ -141,10 +165,14 @@
    ]
   },
   "xmws5": {
-   "version": "1.0.50",
-   "file_name": "downloads/com.migulu.riddlejoker.release.1.0.50_code63-round.rpk",
-   "versionCode": 63,
+   "version": "1.0.51",
+   "file_name": "downloads/com.migulu.riddlejoker.release.1.0.51_code64-round.rpk",
+   "versionCode": 64,
    "updatelogs": [
+    {
+     "version": "1.0.51",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.50",
      "content": "字幕换行修复，导入器自动跳转恢复；胶囊屏包体条目大幅减少，安装更快"
@@ -156,10 +184,14 @@
    ]
   },
   "xmws541": {
-   "version": "1.0.50",
-   "file_name": "downloads/com.migulu.riddlejoker.release.1.0.50_code63-round.rpk",
-   "versionCode": 63,
+   "version": "1.0.51",
+   "file_name": "downloads/com.migulu.riddlejoker.release.1.0.51_code64-round.rpk",
+   "versionCode": 64,
    "updatelogs": [
+    {
+     "version": "1.0.51",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.50",
      "content": "字幕换行修复，导入器自动跳转恢复；胶囊屏包体条目大幅减少，安装更快"
@@ -171,10 +203,14 @@
    ]
   },
   "xmb9": {
-   "version": "1.0.50",
-   "file_name": "downloads/com.migulu.riddlejoker.release.1.0.50_code63-capsule.rpk",
-   "versionCode": 63,
+   "version": "1.0.51",
+   "file_name": "downloads/com.migulu.riddlejoker.release.1.0.51_code64-capsule.rpk",
+   "versionCode": 64,
    "updatelogs": [
+    {
+     "version": "1.0.51",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.50",
      "content": "字幕换行修复，导入器自动跳转恢复；胶囊屏包体条目大幅减少，安装更快"
@@ -186,10 +222,14 @@
    ]
   },
   "xmb10": {
-   "version": "1.0.50",
-   "file_name": "downloads/com.migulu.riddlejoker.release.1.0.50_code63-capsule.rpk",
-   "versionCode": 63,
+   "version": "1.0.51",
+   "file_name": "downloads/com.migulu.riddlejoker.release.1.0.51_code64-capsule.rpk",
+   "versionCode": 64,
    "updatelogs": [
+    {
+     "version": "1.0.51",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.50",
      "content": "字幕换行修复，导入器自动跳转恢复；胶囊屏包体条目大幅减少，安装更快"
@@ -201,10 +241,14 @@
    ]
   },
   "xmb10nfc": {
-   "version": "1.0.50",
-   "file_name": "downloads/com.migulu.riddlejoker.release.1.0.50_code63-capsule.rpk",
-   "versionCode": 63,
+   "version": "1.0.51",
+   "file_name": "downloads/com.migulu.riddlejoker.release.1.0.51_code64-capsule.rpk",
+   "versionCode": 64,
    "updatelogs": [
+    {
+     "version": "1.0.51",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.50",
      "content": "字幕换行修复，导入器自动跳转恢复；胶囊屏包体条目大幅减少，安装更快"
@@ -216,10 +260,14 @@
    ]
   },
   "xmb11": {
-   "version": "1.0.50",
-   "file_name": "downloads/com.migulu.riddlejoker.release.1.0.50_code63-capsule.rpk",
-   "versionCode": 63,
+   "version": "1.0.51",
+   "file_name": "downloads/com.migulu.riddlejoker.release.1.0.51_code64-capsule.rpk",
+   "versionCode": 64,
    "updatelogs": [
+    {
+     "version": "1.0.51",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.50",
      "content": "字幕换行修复，导入器自动跳转恢复；胶囊屏包体条目大幅减少，安装更快"
@@ -231,10 +279,14 @@
    ]
   },
   "xmb11nfc": {
-   "version": "1.0.50",
-   "file_name": "downloads/com.migulu.riddlejoker.release.1.0.50_code63-capsule.rpk",
-   "versionCode": 63,
+   "version": "1.0.51",
+   "file_name": "downloads/com.migulu.riddlejoker.release.1.0.51_code64-capsule.rpk",
+   "versionCode": 64,
    "updatelogs": [
+    {
+     "version": "1.0.51",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.50",
      "content": "字幕换行修复，导入器自动跳转恢复；胶囊屏包体条目大幅减少，安装更快"
@@ -246,10 +298,14 @@
    ]
   },
   "xmrw5": {
-   "version": "1.0.50",
-   "file_name": "downloads/com.migulu.riddlejoker.release.1.0.50_code63-rw6.rpk",
-   "versionCode": 63,
+   "version": "1.0.51",
+   "file_name": "downloads/com.migulu.riddlejoker.release.1.0.51_code64-rw6.rpk",
+   "versionCode": 64,
    "updatelogs": [
+    {
+     "version": "1.0.51",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.50",
      "content": "字幕换行修复，导入器自动跳转恢复；胶囊屏包体条目大幅减少，安装更快"
@@ -261,10 +317,14 @@
    ]
   },
   "xmrw5xring": {
-   "version": "1.0.50",
-   "file_name": "downloads/com.migulu.riddlejoker.release.1.0.50_code63-rw6.rpk",
-   "versionCode": 63,
+   "version": "1.0.51",
+   "file_name": "downloads/com.migulu.riddlejoker.release.1.0.51_code64-rw6.rpk",
+   "versionCode": 64,
    "updatelogs": [
+    {
+     "version": "1.0.51",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.50",
      "content": "字幕换行修复，导入器自动跳转恢复；胶囊屏包体条目大幅减少，安装更快"
@@ -276,10 +336,14 @@
    ]
   },
   "xmrw6": {
-   "version": "1.0.50",
-   "file_name": "downloads/com.migulu.riddlejoker.release.1.0.50_code63-rw6.rpk",
-   "versionCode": 63,
+   "version": "1.0.51",
+   "file_name": "downloads/com.migulu.riddlejoker.release.1.0.51_code64-rw6.rpk",
+   "versionCode": 64,
    "updatelogs": [
+    {
+     "version": "1.0.51",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.50",
      "content": "字幕换行修复，导入器自动跳转恢复；胶囊屏包体条目大幅减少，安装更快"
